@@ -7,7 +7,7 @@ body:
     attributes:
       label: blueBerryOS version
       description: Include the version and build date or package version if known.
-      placeholder: "Example: 1.0 Boreale"
+      placeholder: "Example: 1.1 LTS Boreale"
     validations:
       required: true
   - type: dropdown
@@ -19,6 +19,7 @@ body:
         - AMD64 ISO (installed)
         - VirtualBox OVA
         - Raspberry Pi ARM64
+        - Berry Server AMD64
         - Other / unsure
     validations:
       required: true
@@ -50,7 +51,7 @@ body:
     id: logs
     attributes:
       label: Relevant logs
-      description: Paste only the relevant excerpt. Remove passwords, tokens, email addresses and other personal information before posting.
+      description: Paste only the relevant excerpt. Remove Enterprise invitation codes, passwords, tokens, email addresses and other personal information before posting.
       render: text
     validations:
       required: false
